@@ -20,6 +20,7 @@
 hello ji
 - [suman-kumar](https://github.com/sumankr1211)
 - [Katio-Kyou](https://github.com/Katio-Kyou)
+- [Nishi Yadav](https://github.com/NishiYadav0)
 - [h3nr1-d14z](https://github.com/h3nr1-d14z)
 - [penafortemarco](https://github.com/penafortemarco)
 - [Prudhvi](https://github.com/prudhvisai26)
